@@ -1,12 +1,11 @@
 /**
  * Kingsley Mmadubugwu - Portfolio Website
  * Network Engineer & System Administrator
- * Features: Particles.js, AOS animations, YouTube modal, Formspree contact, smooth scrolling, back to top
+ * Features: Particles.js, AOS animations, Formspree contact, smooth scrolling, back to top
  */
 
 // Wait for everything to load
 window.addEventListener('DOMContentLoaded', function() {
-    console.log('Portfolio initialized - Starting all features');
     
     // ========== INITIALIZE AOS (Animate on Scroll) ==========
     if (typeof AOS !== 'undefined') {
@@ -16,7 +15,6 @@ window.addEventListener('DOMContentLoaded', function() {
             offset: 100,
             disable: false
         });
-        console.log('AOS animations initialized');
     } else {
         console.error('AOS library not loaded - Check CDN connection');
     }
@@ -72,7 +70,6 @@ window.addEventListener('DOMContentLoaded', function() {
                 }
             }
         });
-        console.log('Particles.js background initialized');
     } else {
         console.error('Particles.js not loaded - Applying fallback background');
         const particlesElement = document.getElementById('particles-js');
@@ -80,60 +77,6 @@ window.addEventListener('DOMContentLoaded', function() {
             particlesElement.style.background = 'linear-gradient(135deg, #020617, #0f172a)';
         }
     }
-    
-    // ========== YOUTUBE MODAL INTEGRATION ==========
-    const youtubeModal = document.getElementById('youtubeModal');
-    const youtubeIframe = document.getElementById('youtubeIframe');
-    const modalClose = document.querySelector('.youtube-modal .modal-close');
-    
-    // Open video modal function - FIXED: Using youtube-nocookie.com to prevent Error 153
-    window.openVideoModal = function(videoId) {
-        if (youtubeIframe && youtubeModal) {
-            // Use youtube-nocookie.com instead of youtube.com to avoid referrer blocking
-            youtubeIframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
-            youtubeModal.style.display = 'block';
-            document.body.style.overflow = 'hidden';
-        }
-    };
-    
-    // Close video modal function
-    window.closeVideoModal = function() {
-        if (youtubeIframe && youtubeModal) {
-            youtubeIframe.src = '';
-            youtubeModal.style.display = 'none';
-            document.body.style.overflow = 'auto';
-        }
-    };
-    
-    // Add click handlers to all video demo buttons and thumbnails
-    document.querySelectorAll('.video-demo-btn, .youtube-thumbnail').forEach(element => {
-        element.addEventListener('click', function(e) {
-            e.stopPropagation();
-            const videoId = this.getAttribute('data-video-id');
-            if (videoId) {
-                openVideoModal(videoId);
-            }
-        });
-    });
-    
-    // Close modal when clicking close button
-    if (modalClose) {
-        modalClose.addEventListener('click', closeVideoModal);
-    }
-    
-    // Close modal when clicking outside
-    window.addEventListener('click', (e) => {
-        if (e.target === youtubeModal) {
-            closeVideoModal();
-        }
-    });
-    
-    // Close modal with Escape key
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && youtubeModal && youtubeModal.style.display === 'block') {
-            closeVideoModal();
-        }
-    });
     
     // ========== SMOOTH SCROLLING FOR NAVIGATION ==========
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -215,45 +158,7 @@ window.addEventListener('DOMContentLoaded', function() {
             e.stopPropagation();
             navLinksMenu.classList.toggle('active');
         });
-    } else {
-        console.warn('Mobile menu elements not found');
     }
-    
-    // ========== CASE STUDIES FILTERING ==========
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const caseCards = document.querySelectorAll('.case-card');
-    
-    if (filterButtons.length > 0 && caseCards.length > 0) {
-        filterButtons.forEach(button => {
-            button.addEventListener('click', () => {
-                filterButtons.forEach(btn => btn.classList.remove('active'));
-                button.classList.add('active');
-                
-                const filterValue = button.getAttribute('data-filter');
-                
-                caseCards.forEach(card => {
-                    const categories = card.getAttribute('data-category');
-                    
-                    if (filterValue === 'all' || categories.includes(filterValue)) {
-                        card.style.display = 'block';
-                        card.style.animation = 'fadeIn 0.5s ease';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-            });
-        });
-    }
-    
-    // Add fadeIn animation for filtered cards
-    const style = document.createElement('style');
-    style.textContent = `
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    `;
-    document.head.appendChild(style);
     
     // ========== CONTACT FORM HANDLING WITH FORMSPREE ==========
     const contactForm = document.getElementById('contact-form');
@@ -389,51 +294,6 @@ window.addEventListener('DOMContentLoaded', function() {
         requestAnimationFrame(update);
     }
     
-    // ========== TYPING EFFECT FOR HERO SUBTITLE ==========
-    const heroText = document.querySelector('.hero-text h2');
-    if (heroText && !heroText.hasAttribute('data-typed')) {
-        const originalText = heroText.textContent;
-        heroText.textContent = '';
-        let i = 0;
-        
-        function typeWriter() {
-            if (i < originalText.length) {
-                heroText.textContent += originalText.charAt(i);
-                i++;
-                setTimeout(typeWriter, 50);
-            }
-        }
-        
-        heroText.setAttribute('data-typed', 'true');
-        typeWriter();
-    }
-    
-    // ========== PARALLAX EFFECT FOR HERO IMAGE ==========
-    window.addEventListener('scroll', function() {
-        const scrolled = window.pageYOffset;
-        const heroImage = document.querySelector('.hero-image');
-        if (heroImage) {
-            // Parallax only on wide screens; when stacked, the photo would cover the next section
-            heroImage.style.transform = window.innerWidth > 968 ? `translateY(${scrolled * 0.2}px)` : '';
-        }
-    });
-    
-    console.log('All features initialized successfully');
-});
-
-// ========== PRELOADER / SPLASH SCREEN ==========
-window.addEventListener('load', function() {
-    const preloader = document.getElementById('preloader');
-    if (preloader) {
-        // Add a minimum display time of 1.5 seconds for better UX
-        setTimeout(function() {
-            preloader.classList.add('hide');
-            // Remove from DOM after animation completes
-            setTimeout(function() {
-                preloader.style.display = 'none';
-            }, 500);
-        }, 1500);
-    }
 });
 
 // ========== GLOBAL ERROR HANDLING ==========

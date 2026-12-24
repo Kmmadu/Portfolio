@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Kingsley Mmadubugwu | Network Engineer Portfolio</title>
+  <meta name="description" content="Network engineer in Lagos with 2+ years at a wireless ISP. MTCNA and MTCRE certified. Builds Python tools for network operations."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Kingsley Mmadubugwu | Network Engineer"/>
+  <meta property="og:description" content="Wireless ISP network engineer, MTCNA and MTCRE certified, building Python tools for network operations."/>
+  <meta property="og:url" content="https://kmmadu.github.io/Portfolio/"/>
+  <meta property="og:image" content="https://kmmadu.github.io/Portfolio/assets/IMG_2312.JPG"/>
   <link rel="stylesheet" href="style.css"/>
   <!-- AOS Animation Library -->
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
@@ -15,19 +21,6 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2338bdf8'/%3E%3Ctext x='50' y='67' font-size='50' text-anchor='middle' fill='white' font-weight='bold'%3EKM%3C/text%3E%3C/svg%3E">
 </head>
 <body>
-
-<!-- Preloader / Splash Screen -->
-<div class="preloader" id="preloader">
-  <div class="preloader-content">
-    <div class="preloader-logo">KM</div>
-    <div class="preloader-subtitle">NETWORK ENGINEER & SYSTEM ADMINISTRATOR</div>
-    <div class="preloader-dots">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-  </div>
-</div>
 
 <!-- Navigation Bar -->
 <header>
@@ -55,23 +48,21 @@
 <section id="home" class="hero">
   <div class="hero-container">
     <div class="hero-text" data-aos="fade-right">
-      <h1>Hi There,</h1>
-      <h1>I'm <span class="highlight">Kingsley</span></h1>
-      <h2>Network Engineer & System Administrator</h2>
-      <p class="hero-description">Supporting, monitoring, and improving network infrastructure and system reliability.</p>
+      <h1>Hi, I'm <span class="highlight">Kingsley</span></h1>
+      <h2>Network Engineer</h2>
+      <p class="hero-description">I troubleshoot and monitor wireless ISP networks, and build Python tools for network operations.</p>
 
       <div class="hero-buttons">
         <a href="#projects" class="btn">View Projects</a>
-        <a href="assets/Mmadubugwu_Kingsley.pdf" class="btn-outline" download>Download CV</a>
+        <a href="assets/Mmadubugwu_Kingsley.pdf" class="btn-outline" download="Kingsley Mmadubugwu - Resume.pdf">Download CV</a>
       </div>
 
       <div class="social-icons">
-        <a href="https://www.linkedin.com/in/kingsley-mmadubugwu-698776268/" target="_blank"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/Kmmadu" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="https://x.com/K_mmadu" target="_blank"><i class="fab fa-x-twitter"></i></a>
-        <a href="https://wa.me/2349076055774" target="_blank"><i class="fab fa-whatsapp"></i></a>
-        <a href="https://www.instagram.com/kingsleymmadu_/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://dev.to/kmtech" target="_blank"><i class="fab fa-dev"></i></a>
+        <a href="https://www.linkedin.com/in/kingsley-mmadubugwu-698776268/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Kmmadu" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://x.com/K_mmadu" target="_blank" rel="noopener" aria-label="X" title="X"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://wa.me/2349076055774" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://dev.to/kmtech" target="_blank" rel="noopener" aria-label="DEV Community" title="DEV Community"><i class="fab fa-dev"></i></a>
       </div>
     </div>
 
@@ -88,7 +79,7 @@
   <div class="container">
     <div class="section-header" data-aos="fade-up">
       <h2>About Me</h2>
-      <p class="section-subtitle">Network engineer passionate about building reliable infrastructure</p>
+      <p class="section-subtitle">Network engineering, backed by software skills</p>
     </div>
     <div class="about-content">
       <div class="about-text" data-aos="fade-right">
@@ -115,8 +106,8 @@
           <p>Years Experience</p>
         </div>
         <div class="stat">
-          <h3>4</h3>
-          <p>Featured Projects</p>
+          <h3>7+</h3>
+          <p>Projects Completed</p>
         </div>
         <div class="stat">
           <h3>3</h3>
@@ -146,10 +137,11 @@
             <h3>Tidemark</h3>
             <span class="project-status completed">Released</span>
           </div>
-          <p>A Linux desktop app and command-line tool that backs up network device configurations over SSH and shows exactly what changed between backups. Runs daily backups with failure alerts, and restores Cisco IOS devices with safety checks. MikroTik RouterOS is supported for backup and comparison.</p>
+          <p>A Linux desktop app and command-line tool that backs up network device configurations over SSH and shows exactly what changed between backups. Runs daily backups with failure alerts, and supports MikroTik RouterOS and Cisco IOS (Cisco tested in simulation). Covered by 500+ automated tests and shipped as a Debian package.</p>
           <div class="tech-stack">
             <span>Python</span>
             <span>PySide6</span>
+            <span>Netmiko</span>
             <span>SSH</span>
             <span>Git</span>
             <span>Linux</span>
@@ -168,7 +160,7 @@
         </div>
         <div class="project-content">
           <div class="project-header">
-            <h3>NetPulse Monitoring Tool</h3>
+            <h3>NetPulse</h3>
             <span class="project-status completed">Completed</span>
           </div>
           <p>Network monitoring over ICMP with email alerts when devices go down, recover or start flapping. Includes a desktop app where you draw your topology and watch device status update live, plus a web dashboard and a command-line tool.</p>
@@ -196,9 +188,7 @@
             <h3>Helpdesk Ticketing System</h3>
             <span class="project-status completed">Completed</span>
           </div>
-          <p>
-            Designed and built a full-stack IT Helpdesk Ticketing System that simulates real-world Service Desk workflows. Features include incident management, ticket lifecycle tracking, activity timelines, troubleshooting documentation, a searchable knowledge base, dashboard analytics, and email-to-ticket automation for streamlined support operations.
-          </p>
+          <p>A full-stack incident ticketing system modelled on NOC and IT support workflows, with ticket tracking, activity timelines, a knowledge base, JWT authentication, role-based access and email-to-ticket automation.</p>
           <div class="tech-stack">
             <span>FastAPI</span>
             <span>SQLite</span>
@@ -240,6 +230,7 @@
       </div>
 
     </div>
+    <p class="more-projects"><a href="https://github.com/Kmmadu?tab=repositories" target="_blank" rel="noopener" class="btn-outline">More projects on GitHub</a></p>
   </div>
 </section>
 
@@ -297,7 +288,7 @@
           <i class="fas fa-code"></i>
         </div>
         <h3>ALX Software Engineering</h3>
-        <p class="cert-issuer">Full-stack development program</p>
+        <p class="cert-issuer">Backend Track</p>
         <p class="cert-date">Earned 2024</p>
         <a
           href="https://savanna.alxafrica.com/certificates/TGBfShY7Lc"
@@ -337,13 +328,14 @@
         <div class="timeline-dot"></div>
         <div class="timeline-date">2025 - Present</div>
         <div class="timeline-content">
-          <h3>IT Engineer</h3>
+          <h3>IT Network Engineer</h3>
           <h4>SwiftTalk Ltd</h4>
-          <p>
-            Maintain, monitor, and troubleshoot network infrastructure, supporting system reliability and minimizing downtime.
-            Monitor network performance using MikroTik WinBox and The Dude, proactively identifying and resolving connectivity issues.
-            Provide technical support for internal users and assist with system administration tasks.
-          </p>
+          <ul>
+            <li>Handle daily customer calls about slow, erratic or dropping links, checking wireless frequency, link usage and latency in WinBox.</li>
+            <li>Trace faults to customer equipment, cabling or the base station, then fix, dispatch field engineers or escalate with clear handover notes.</li>
+            <li>Monitor a live network of 99+ devices with WinBox and The Dude.</li>
+            <li>Diagnose Layer 2 and Layer 3 faults, apply configuration changes and keep incident logs and documentation.</li>
+          </ul>
           <div class="timeline-skills">
             <span>Network Monitoring</span>
             <span>System Troubleshooting</span>
@@ -360,12 +352,11 @@
         <div class="timeline-content">
           <h3>IT Intern & Field Engineering Assistant</h3>
           <h4>SwiftTalk Ltd</h4>
-          <p>
-            Completed a one-year industrial training program, assisting field engineers with network equipment installation,
-            configuration, and maintenance at client sites. Gained hands-on experience with The Dude monitoring tool,
-            VNC remote access, and basic router configuration. Participated in troubleshooting network issues,
-            cable management, and documentation of IT procedures.
-          </p>
+          <ul>
+            <li>Installed and commissioned network equipment at client sites under senior engineer supervision.</li>
+            <li>Used The Dude and VNC Viewer for remote fault detection and device access.</li>
+            <li>Kept fault logs, escalated complex issues and managed cabling and process documentation.</li>
+          </ul>
           <div class="timeline-skills">
             <span>Field Installation</span>
             <span>Network Equipment Setup</span>
@@ -552,8 +543,8 @@
         <h3>Let's Connect</h3>
         <p>I am always interested in new opportunities and collaborations.</p>
         <div class="contact-details">
-          <div><i class="fas fa-envelope"></i> mmadubugwukingsley@gmail.com</div>
-          <div><i class="fas fa-phone"></i> +234 907 605 5774</div>
+          <div><i class="fas fa-envelope"></i> <a href="mailto:mmadubugwukingsley@gmail.com">mmadubugwukingsley@gmail.com</a></div>
+          <div><i class="fas fa-phone"></i> <a href="tel:+2349076055774">+234 907 605 5774</a></div>
           <div><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</div>
         </div>
       </div>

@@ -1306,3 +1306,10 @@ footer {
     align-items: flex-start;
   }
 }
+/* ========== LINKS, EXPERIENCE LIST, MORE PROJECTS ========== */
+.timeline-content ul { padding-left: 1.2rem; margin-bottom: 1rem; text-align: left; }
+.timeline-content li { margin-bottom: 0.4rem; }
+.contact-details a { color: inherit; text-decoration: none; }
+.contact-details a:hover { color: var(--accent); }
+.more-projects { text-align: center; margin-top: 2.5rem; }
+.more-projects a { display: inline-block; }
