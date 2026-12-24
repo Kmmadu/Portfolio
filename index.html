@@ -92,21 +92,20 @@
     </div>
     <div class="about-content">
       <div class="about-text" data-aos="fade-right">
-        <p>I'm an IT Engineer with <span class="highlight">2+ years</span> of hands-on experience in networking, system administration, and infrastructure support. I specialize in monitoring and securing network systems, with a growing focus on cybersecurity and automation.</p>
+        <p>I'm an IT Network Engineer at SwiftTalk Ltd, a wireless ISP in Lagos, with <span class="highlight">2+ years</span> of hands-on experience. When a customer calls, I check their link and work out whether the problem is heavy usage, an unstable link, high latency or a fault at the base station.</p>
         
-        <p>I have worked on real-world projects involving network monitoring, system troubleshooting, and infrastructure reliability, alongside formal training in software engineering.</p>
+        <p>I also write software. After the ALX Software Engineering (Backend) programme, I build Python tools for everyday network problems, such as Tidemark for configuration backups and NetPulse for monitoring. I'm MTCNA and MTCRE certified, and currently learning AWS.</p>
         
         <p><strong style="color: var(--text-primary);">Key areas of focus:</strong></p>
         <div class="skills">
-          <span>IT Support and Infrastructure</span>
-          <span>Cisco Networking</span>
-          <span>System Troubleshooting</span>
-          <span>Network Monitoring</span>
-          <span>Python (Automation Learning)</span>
-          <span>MikroTik WinBox</span>
-          <span>The Dude</span>
-          <span>VNC Viewer</span>
-          <span>Linux CLI</span>
+          <span>ISP &amp; Wireless Link Troubleshooting</span>
+          <span>MikroTik RouterOS &amp; Routing</span>
+          <span>VLANs, DHCP &amp; NAT</span>
+          <span>Network Monitoring &amp; Alerting</span>
+          <span>Network Automation with Python</span>
+          <span>Backend APIs with FastAPI</span>
+          <span>Linux</span>
+          <span>AWS (Learning)</span>
         </div>
       </div>
       
@@ -116,8 +115,8 @@
           <p>Years Experience</p>
         </div>
         <div class="stat">
-          <h3>7+</h3>
-          <p>Projects Completed</p>
+          <h3>4</h3>
+          <p>Featured Projects</p>
         </div>
         <div class="stat">
           <h3>3</h3>
@@ -137,8 +136,58 @@
     </div>
     <div class="projects-grid">
 
-      <!-- Helpdesk Ticketing System -->
+      <!-- Tidemark -->
+      <div class="project-card" data-aos="fade-up">
+        <div class="project-image">
+          <img src="assets/tidemark_history.png" alt="Tidemark showing the difference between two router config backups">
+        </div>
+        <div class="project-content">
+          <div class="project-header">
+            <h3>Tidemark</h3>
+            <span class="project-status completed">Released</span>
+          </div>
+          <p>A Linux desktop app and command-line tool that backs up network device configurations over SSH and shows exactly what changed between backups. Runs daily backups with failure alerts, and restores Cisco IOS devices with safety checks. MikroTik RouterOS is supported for backup and comparison.</p>
+          <div class="tech-stack">
+            <span>Python</span>
+            <span>PySide6</span>
+            <span>SSH</span>
+            <span>Git</span>
+            <span>Linux</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Kmmadu/tidemark" target="_blank"><i class="fab fa-github"></i> GitHub Repository</a>
+            <a href="https://github.com/Kmmadu/tidemark/releases/latest" target="_blank" class="video-link"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- NetPulse -->
       <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-image">
+          <img src="assets/netpulse_desktop.png" alt="NetPulse desktop topology map showing device status">
+        </div>
+        <div class="project-content">
+          <div class="project-header">
+            <h3>NetPulse Monitoring Tool</h3>
+            <span class="project-status completed">Completed</span>
+          </div>
+          <p>Network monitoring over ICMP with email alerts when devices go down, recover or start flapping. Includes a desktop app where you draw your topology and watch device status update live, plus a web dashboard and a command-line tool.</p>
+          <div class="tech-stack">
+              <span>Python</span>
+              <span>PySide6</span>
+              <span>FastAPI</span>
+              <span>SQLite</span>
+              <span>Docker</span>
+            </div>
+          <div class="project-links">
+            <a href="https://github.com/Kmmadu/NetPulse" target="_blank"><i class="fab fa-github"></i> GitHub Repository</a>
+            <a href="assets/NetPulse_demo_video.mp4" target="_blank" class="video-link"><i class="fas fa-play-circle"></i> Watch Demo Video</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Helpdesk Ticketing System -->
+      <div class="project-card" data-aos="fade-up" data-aos-delay="200">
         <div class="project-image">
           <img src="assets/helpdesk_dashboard.png" alt="Helpdesk Ticketing System Dashboard">
         </div>
@@ -162,56 +211,6 @@
             <a href="https://github.com/Kmmadu/helpdesk-tracker" target="_blank">
               <i class="fab fa-github"></i> GitHub Repository
             </a>
-            <a href="assets/helpdesk_demo.mp4" target="_blank" class="video-link">
-              <i class="fas fa-play-circle"></i> Watch Demo Video
-            </a>
-          </div>
-        </div>
-      </div>
-      
-      <!-- NetPulse -->
-      <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-        <div class="project-image">
-          <img src="assets/NetPulse.png" alt="NetPulse Network Monitoring Dashboard">
-        </div>
-        <div class="project-content">
-          <div class="project-header">
-            <h3>NetPulse Monitoring Tool</h3>
-            <span class="project-status completed">Completed</span>
-          </div>
-          <p>Built a lightweight network monitoring solution that tracks device availability through ICMP ping requests and delivers automated email alerts during outages or recovery events. Features a real-time web dashboard for infrastructure visibility.</p>
-          <div class="tech-stack">
-            <span>Python</span>
-            <span>ICMP/Ping</span>
-            <span>SMTP</span>
-            <span>Flask</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Kmmadu/NetPulse" target="_blank"><i class="fab fa-github"></i> GitHub Repository</a>
-            <a href="assets/NetPulse_demo_video.mp4" target="_blank" class="video-link"><i class="fas fa-play-circle"></i> Watch Demo Video</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- AutoConfigBackup -->
-      <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-        <div class="project-image">
-          <img src="assets/In_Progress.png" alt="AutoConfigBackup - In Development">
-          <div class="coming-soon-badge">In Development</div>
-        </div>
-        <div class="project-content">
-          <div class="project-header">
-            <h3>AutoConfigBackup</h3>
-            <span class="project-status in-progress">In Development</span>
-          </div>
-          <p>Automated network configuration backup system using Python, Netmiko, and APScheduler. Will support scheduled backups, change detection, version control, and email notifications for network devices.</p>
-          <div class="tech-stack">
-            <span>Python</span>
-            <span>Netmiko</span>
-            <span>APScheduler</span>
-          </div>
-          <div class="project-links">
-            <a href="#" style="opacity:0.6; cursor: not-allowed;"><i class="fab fa-github"></i> In Development</a>
           </div>
         </div>
       </div>
@@ -310,14 +309,14 @@
         </a>
       </div>
 
-      <!-- CCNA - In Progress -->
+      <!-- AWS - In Progress -->
       <div class="cert-card" data-aos="zoom-in" data-aos-delay="300">
         <div class="cert-icon-wrapper">
-          <i class="fas fa-spinner fa-pulse"></i>
+          <i class="fab fa-aws"></i>
         </div>
-        <h3>CCNA (Cisco)</h3>
-        <p class="cert-issuer">Cisco Certified Network Associate</p>
-        <p class="cert-date">In Progress</p>
+        <h3>AWS</h3>
+        <p class="cert-issuer">Amazon Web Services cloud training</p>
+        <p class="cert-date">Started 2026</p>
         <span class="cert-badge">In Progress</span>
       </div>
 

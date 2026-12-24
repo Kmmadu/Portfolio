@@ -355,8 +355,9 @@ window.addEventListener('DOMContentLoaded', function() {
                 const stats = entry.target.querySelectorAll('.stat h3');
                 stats.forEach(stat => {
                     const finalValue = parseInt(stat.textContent);
+                    const suffix = stat.textContent.includes('+') ? '+' : '';
                     if (!isNaN(finalValue) && !stat.hasAttribute('data-counted')) {
-                        animateValue(stat, 0, finalValue, 1000);
+                        animateValue(stat, 0, finalValue, 1000, suffix);
                         stat.setAttribute('data-counted', 'true');
                     }
                 });
@@ -369,19 +370,19 @@ window.addEventListener('DOMContentLoaded', function() {
         observer.observe(aboutSection);
     }
     
-    function animateValue(element, start, end, duration) {
+    function animateValue(element, start, end, duration, suffix) {
         const startTime = performance.now();
         
         function update(currentTime) {
             const elapsed = currentTime - startTime;
             const progress = Math.min(elapsed / duration, 1);
             const current = Math.floor(progress * (end - start) + start);
-            element.textContent = current + '+';
+            element.textContent = current + suffix;
             
             if (progress < 1) {
                 requestAnimationFrame(update);
             } else {
-                element.textContent = end + '+';
+                element.textContent = end + suffix;
             }
         }
         
@@ -412,7 +413,8 @@ window.addEventListener('DOMContentLoaded', function() {
         const scrolled = window.pageYOffset;
         const heroImage = document.querySelector('.hero-image');
         if (heroImage) {
-            heroImage.style.transform = `translateY(${scrolled * 0.2}px)`;
+            // Parallax only on wide screens; when stacked, the photo would cover the next section
+            heroImage.style.transform = window.innerWidth > 968 ? `translateY(${scrolled * 0.2}px)` : '';
         }
     });
     
