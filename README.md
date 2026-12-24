@@ -2,6 +2,8 @@
 
 Source for [kmmadu.github.io/Portfolio](https://kmmadu.github.io/Portfolio/): projects, certifications, experience and troubleshooting case studies.
 
+![Portfolio home page](assets/portfolio_screenshot.png)
+
 Plain HTML, CSS and JavaScript, with AOS, particles.js, Font Awesome and a Formspree contact form.
 
 ## Run locally
